@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.venv/
+backend/.venv/
+__pycache__/
+.pytest_cache/
+/frontend/dist/
+node_modules/
+coverage/
+*.egg-info/
+*.pyc
+*.tsbuildinfo
+.wireit/
